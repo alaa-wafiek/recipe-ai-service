@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Environment
+.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Model artifacts (large binary files — store in DVC or cloud storage)
+data/faiss_index.bin
+data/intent_classifier.pkl
+data/intent_vectorizer.pkl
+data/recipes.json
+*.faiss
+*.csv
+*.pkl
+# Keep the data directory structure
+!data/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Torch cache
+*.pt
+*.pth
